@@ -4,7 +4,6 @@
 
 To interface an LED, push button, and digital sensor with the GPIO pins of a Raspberry Pi Pico and control and monitor the connected devices using MicroPython in the Wokwi simulation environment.
 
----
 
 # Hardware / Software Tools Required
 
@@ -22,11 +21,8 @@ To interface an LED, push button, and digital sensor with the GPIO pins of a Ras
 
 # Circuit Diagram
 
----
+<img width="487" height="366" alt="Screenshot 2026-12-07 160313" src="https://github.com/user-attachments/assets/7127210c-8c7a-4ec7-876c-2091a872579c" />
 
-**To upload Wokwi circuit diagram**
-
----
 
 # GPIO Connections
 
@@ -170,8 +166,7 @@ except KeyboardInterrupt:
 ---
 
 # Observation
-
-
+<img width="1600" height="865" alt="WhatsApp Image 2026-12-05 at 12 48 44" src="https://github.com/user-attachments/assets/5d45bcd1-9045-43ee-9805-717779156987" />
 
 ---
 
